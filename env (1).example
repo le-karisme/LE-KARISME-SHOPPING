@@ -1,0 +1,5 @@
+# Exemple de variables d'environnement
+NEXT_PUBLIC_SITE_NAME='Le Karisme Business ⚙️'
+# STRIPE_PUBLIC_KEY=pk_test_xxx
+# STRIPE_SECRET_KEY=sk_test_xxx
+ADMIN_PASSWORD=ton_mot_de_passe_admin
